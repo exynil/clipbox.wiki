@@ -1,4 +1,4 @@
-Welcome to the clipbox wiki!
+[logo.svg](https://github.com/exynil/clipbox/blob/master/logo.svg)
 
 ## Overview
 
