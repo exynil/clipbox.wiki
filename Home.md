@@ -2,6 +2,8 @@
 
 Clipbox is a clipboard manager designed specifically for Wayland environments. It provides multiple independent buffers, intelligent password masking, image preview capabilities, and seamless integration with rofi for a keyboard-driven workflow.
 
+---
+
 [Features](https://github.com/exynil/clipbox/wiki/2.-Features)
 
 [Instalation](https://github.com/exynil/clipbox/wiki/3.-Instalation)
