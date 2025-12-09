@@ -14,4 +14,6 @@ Clipbox is a clipboard manager designed specifically for Wayland environments. I
 
 [Troubleshooting](https://github.com/exynil/clipbox/wiki/7.-Troubleshooting)
 
+---
+
 If you find this project useful, please consider giving it a ⭐ on GitHub – it helps more people discover it and motivates further development!
