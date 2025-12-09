@@ -18,4 +18,4 @@
 
 ---
 
-If you find this project useful, please consider giving it a ⭐ on GitHub – it helps more people discover it and motivates further development!
+**Star ⭐ this repo if you find it useful!**
