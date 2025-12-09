@@ -1,4 +1,4 @@
-[logo.svg](https://github.com/exynil/clipbox/blob/master/logo.svg)
+<img src="https://github.com/exynil/clipbox/blob/master/logo.svg">
 
 ## Overview
 
