@@ -4,18 +4,4 @@
 
 ---
 
-[Features](https://github.com/exynil/clipbox/wiki/2.-Features)
-
-[Instalation](https://github.com/exynil/clipbox/wiki/3.-Instalation)
-
-[Quick Start](https://github.com/exynil/clipbox/wiki/4.-Quick-Start)
-
-[Configuration](https://github.com/exynil/clipbox/wiki/5.-Configuration)
-
-[Database Management](https://github.com/exynil/clipbox/wiki/6.-Database-Management)
-
-[Troubleshooting](https://github.com/exynil/clipbox/wiki/7.-Troubleshooting)
-
----
-
 **Star ⭐ this repo if you find it useful!**
